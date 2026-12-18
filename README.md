@@ -55,18 +55,19 @@
     <br>
 
     <button onclick="clearDisplay()">C</button>
-    
-    <button onclick="add('+')">+</button>
-    <button onclick="add('-')">-</button>
+   <br>
+
+    <button onclick="add('/')">/</button>
     <button onclick="add('*')">*</button>
-    <button onclick="add('/)">/</button>
+    <button onclick="add('-')">-</button>
+    <button onclick="add('+')">+</button>
 
     <br>
 
     <button onclick="add('7')">7</button>
     <button onclick="add('8')">8</button>
     <button onclick="add('9')">9</button>
-    <button onclick="calculate()">=</button>
+    
     
 
     <br>
@@ -82,6 +83,8 @@
     <button onclick="add('2')">2</button>
     <button onclick="add('3')">3</button>
     <button onclick="add('0')">0</button>
+    
+    <button onclick="calculate()">=</button>
 </div>
 
 <script>
