@@ -55,10 +55,11 @@
     <br>
 
     <button onclick="clearDisplay()">C</button>
-    <button onclick="add('/')">/</button>
-    <button onclick="add('*')">*</button>
-    <button onclick="add('-')">-</button>
+    
     <button onclick="add('+')">+</button>
+    <button onclick="add('-')">-</button>
+    <button onclick="add('*')">*</button>
+    <button onclick="add('/)">/</button>
 
     <br>
 
